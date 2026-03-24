@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Openandpay.com — Premium Domain For Sale</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:        #080D24;
+    --surface:     #0E1530;
+    --blue:        #2D6CDF;
+    --blue-light:  #5A8FF5;
+    --gold:        #F5A623;
+    --gold-soft:   rgba(245,166,35,0.12);
+    --white:       #FFFFFF;
+    --muted:       rgba(255,255,255,0.52);
+    --border:      rgba(255,255,255,0.09);
+    --card-bg:     rgba(255,255,255,0.04);
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+
+  /* ── NAV ─────────────────────────────── */
+  nav {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 99;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 36px;
+    background: rgba(8,13,36,0.82);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+    transition: background .3s, box-shadow .3s;
+  }
+
+  nav.scrolled {
+    background: rgba(8,13,36,0.97);
+    box-shadow: 0 2px 24px rgba(0,0,0,0.5);
+  }
+
+  .logo {
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .logo-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--gold);
+    animation: blink 2.4s ease-in-out infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes blink {
+    0%,100% { opacity: 1; }
+    50%      { opacity: .35; }
+  }
+
+  .tip {
+    position: absolute;
+    top: -34px; left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    background: var(--gold);
+    color: var(--navy);
+    font-size: .7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .2s, transform .2s;
+    letter-spacing: .05em;
+  }
+
+  .tip.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .nav-actions { display: flex; gap: 10px; align-items: center; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+    font-size: .85rem;
+    font-weight: 600;
+    padding: 9px 20px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .2s, border-color .2s, box-shadow .2s, transform .2s;
+    letter-spacing: -.01em;
+  }
+
+  .btn:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.18); }
+
+  .btn-blue {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+  }
+
+  .btn-blue:hover {
+    background: var(--blue-light);
+    border-color: var(--blue-light);
+    box-shadow: 0 4px 20px rgba(45,108,223,0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-gold {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+  }
+
+  .btn-gold:hover {
+    background: #ffb93a;
+    border-color: #ffb93a;
+    box-shadow: 0 4px 20px rgba(245,166,35,0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-lg {
+    font-size: .95rem;
+    padding: 13px 32px;
+    border-radius: 11px;
+  }
+
+  /* ── HERO ────────────────────────────── */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 24px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% -10%, rgba(45,108,223,.22) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 30% at 80% 100%, rgba(245,166,35,.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    max-width: 740px;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--gold-soft);
+    border: 1px solid rgba(245,166,35,.25);
+    color: var(--gold);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+
+  .hero-tag span {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    animation: blink 1.8s ease-in-out infinite;
+  }
+
+  .hero-domain {
+    font-size: clamp(2.6rem, 6.5vw, 4.8rem);
+    font-weight: 800;
+    line-height: 1.06;
+    letter-spacing: -.035em;
+    margin-bottom: 18px;
+    background: linear-gradient(150deg, #ffffff 0%, #d0deff 55%, #f5c97a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    cursor: pointer;
+    transition: filter .2s;
+    position: relative;
+    display: inline-block;
+  }
+
+  .hero-domain:hover { filter: brightness(1.1); }
+
+  .hero-tagline {
+    font-size: clamp(1rem, 2.2vw, 1.15rem);
+    font-weight: 400;
+    color: var(--muted);
+    margin-bottom: 40px;
+    line-height: 1.7;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-tagline strong {
+    color: rgba(255,255,255,.82);
+    font-weight: 600;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+  }
+
+  .hero-stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+
+  .stat-item {
+    padding: 0 28px;
+    text-align: center;
+  }
+
+  .stat-item:not(:last-child) {
+    border-right: 1px solid var(--border);
+  }
+
+  .stat-val {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -.03em;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+
+  .stat-lbl {
+    font-size: .7rem;
+    font-weight: 500;
+    color: var(--muted);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  /* ── SECTIONS ────────────────────────── */
+  section { padding: 88px 24px; }
+
+  .inner { max-width: 960px; margin: 0 auto; }
+
+  .sec-label {
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--blue-light);
+    margin-bottom: 10px;
+  }
+
+  .sec-title {
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    font-weight: 800;
+    letter-spacing: -.03em;
+    line-height: 1.18;
+    margin-bottom: 12px;
+  }
+
+  .sec-desc {
+    font-size: .95rem;
+    color: var(--muted);
+    font-weight: 400;
+    max-width: 460px;
+    line-height: 1.7;
+    margin-bottom: 52px;
+  }
+
+  /* ── WHY ─────────────────────────────── */
+  #why { background: var(--surface); }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+  }
+
+  .why-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px 26px;
+    transition: border-color .25s, transform .25s, box-shadow .25s;
+  }
+
+  .why-card:hover {
+    border-color: rgba(45,108,223,.3);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,.28);
+  }
+
+  .why-icon {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .why-title {
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: -.015em;
+    margin-bottom: 8px;
+  }
+
+  .why-text {
+    font-size: .83rem;
+    color: var(--muted);
+    line-height: 1.7;
+    font-weight: 400;
+  }
+
+  /* ── PERFECT FOR ─────────────────────── */
+  #perfect { background: var(--navy); }
+
+  .use-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+
+  .use-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 16px;
+    text-align: center;
+    transition: border-color .25s, transform .25s;
+    cursor: default;
+  }
+
+  .use-card:hover {
+    border-color: rgba(245,166,35,.25);
+    transform: translateY(-3px);
+  }
+
+  .use-icon { font-size: 1.6rem; display: block; margin-bottom: 10px; }
+
+  .use-label {
+    font-size: .8rem;
+    font-weight: 600;
+    color: rgba(255,255,255,.75);
+    letter-spacing: -.005em;
+  }
+
+  /* ── PRICE ───────────────────────────── */
+  #price { background: var(--surface); text-align: center; }
+
+  .price-box {
+    max-width: 560px;
+    margin: 0 auto;
+    border: 1px solid rgba(245,166,35,.2);
+    border-radius: 22px;
+    padding: 56px 44px;
+    background: rgba(245,166,35,.03);
+    position: relative;
+  }
+
+  .price-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--gold-soft);
+    border: 1px solid rgba(245,166,35,.25);
+    color: var(--gold);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 100px;
+    margin-bottom: 22px;
+  }
+
+  .price-num {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -.05em;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--gold) 0%, #ffcc70 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 6px;
+  }
+
+  .price-note {
+    font-size: .83rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+    font-weight: 400;
+  }
+
+  .price-urgency {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(239,68,68,.08);
+    border: 1px solid rgba(239,68,68,.2);
+    color: #fc8a8a;
+    font-size: .78rem;
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 36px;
+  }
+
+  .price-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+
+  .price-trust {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: .76rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .trust-item .ti { color: var(--blue-light); }
+
+  /* ── FORM ────────────────────────────── */
+  #contact { background: var(--navy); }
+
+  .form-wrap {
+    max-width: 580px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 48px 44px;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .fg { display: flex; flex-direction: column; gap: 7px; }
+  .fg.full { grid-column: 1 / -1; }
+
+  label {
+    font-size: .78rem;
+    font-weight: 600;
+    color: rgba(255,255,255,.7);
+    letter-spacing: .01em;
+  }
+
+  input, textarea {
+    font-family: inherit;
+    font-size: .9rem;
+    background: rgba(255,255,255,.04);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: var(--white);
+    outline: none;
+    width: 100%;
+    transition: border-color .2s, box-shadow .2s;
+    font-weight: 400;
+  }
+
+  input::placeholder, textarea::placeholder { color: rgba(255,255,255,.22); }
+
+  input:focus, textarea:focus {
+    border-color: var(--blue-light);
+    box-shadow: 0 0 0 3px rgba(45,108,223,.14);
+  }
+
+  .fg.err input, .fg.err textarea { border-color: #ef4444; }
+  .err-msg { font-size: .72rem; color: #f87171; display: none; font-weight: 500; }
+  .fg.err .err-msg { display: block; }
+
+  textarea { resize: vertical; min-height: 100px; }
+
+  .btn-submit {
+    font-family: inherit;
+    font-size: .95rem;
+    font-weight: 700;
+    width: 100%;
+    padding: 14px;
+    border-radius: 11px;
+    border: none;
+    background: linear-gradient(135deg, var(--blue) 0%, var(--blue-light) 100%);
+    color: #fff;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: box-shadow .2s, transform .2s;
+    letter-spacing: -.01em;
+  }
+
+  .btn-submit:hover {
+    box-shadow: 0 8px 28px rgba(45,108,223,.45);
+    transform: translateY(-1px);
+  }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .form-success .si { font-size: 2.6rem; margin-bottom: 14px; }
+
+  .form-success h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: -.025em;
+    margin-bottom: 8px;
+  }
+
+  .form-success p { font-size: .88rem; color: var(--muted); }
+
+  /* ── FOOTER ──────────────────────────── */
+  footer {
+    padding: 36px 24px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    background: var(--navy);
+  }
+
+  .footer-name {
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -.02em;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #fff 0%, #f5c97a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .footer-note { font-size: .78rem; color: var(--muted); }
+  .footer-note a { color: var(--blue-light); text-decoration: none; }
+  .footer-note a:hover { color: var(--gold); }
+
+  /* ── FADE IN ──────────────────────────── */
+  .fade {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .6s ease, transform .6s ease;
+  }
+
+  .fade.d1 { transition-delay: .08s; }
+  .fade.d2 { transition-delay: .16s; }
+  .fade.d3 { transition-delay: .24s; }
+  .fade.d4 { transition-delay: .32s; }
+
+  .fade.in { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ──────────────────────── */
+  @media (max-width: 600px) {
+    nav { padding: 0 20px; }
+    .btn:not(.btn-blue) { display: none; }
+    .form-wrap { padding: 32px 22px; }
+    .form-row { grid-template-columns: 1fr; }
+    .fg.full { grid-column: 1; }
+    .price-box { padding: 40px 24px; }
+    .stat-item { padding: 0 16px; }
+    section { padding: 64px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="logo" id="nav-domain">
+    <span class="logo-dot"></span>
+    Openandpay.com
+    <span class="tip" id="nav-tip">Copied!</span>
+  </div>
+  <div class="nav-actions">
+    <a href="#contact" class="btn">Make an Offer</a>
+    <a href="https://checkoutlink.godaddy.com/f0874ccc-f9c6-48f1-8793-71ce90b26f35" target="_blank" class="btn btn-blue">Buy Now · $2,450</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+
+    <div class="hero-tag"><span></span> Premium Domain For Sale</div>
+
+    <div style="position:relative;display:inline-block;">
+      <h1 class="hero-domain" id="hero-domain">Openandpay.com</h1>
+      <span class="tip" id="hero-tip">Copied!</span>
+    </div>
+
+    <div class="hero-tagline" style="text-align: left; background: rgba(255,255,255,0.03); border: 1px solid var(--border); padding: 32px; border-radius: 16px;">
+      <p style="margin-bottom:18px; line-height: 1.5;"><strong>Openandpay.com</strong> is a powerful, brandable .com domain perfectly suited for:</p>
+      
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; font-size: 0.95rem; color: rgba(255,255,255,0.85);">
+        <div>💳 Payment platforms & fintech startups</div>
+        <div>🛒 E-commerce checkout solutions</div>
+        <div>📱 Mobile payment apps</div>
+        <div>🏦 Open banking services</div>
+        <div>🔗 Buy Now Pay Later (BNPL) platforms</div>
+      </div>
+      
+
+      
+      <div style="background: rgba(45,108,223,0.1); padding: 16px; border-radius: 10px; border: 1px solid rgba(45,108,223,0.2);">
+        <p style="font-size: 1.1rem; color: #fff; margin-bottom: 4px;"><strong>Asking Price: $2,500</strong></p>
+        <p style="font-size: 0.85rem; color: var(--gold); margin: 0;">Serious offers considered. Fast transfer via afternic.com escrow.</p>
+      </div>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-gold btn-lg">Make an Offer</a>
+      <a href="#price" class="btn btn-lg">See Pricing</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-val">$2,450</div>
+        <div class="stat-lbl">Asking Price</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">.com</div>
+        <div class="stat-lbl">Extension</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">Instant</div>
+        <div class="stat-lbl">Transfer</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">10+</div>
+        <div class="stat-lbl">Verticals</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY THIS DOMAIN -->
+<section id="why">
+  <div class="inner">
+    <div class="fade">
+      <p class="sec-label">Domain Value</p>
+      <h2 class="sec-title">Why Openandpay.com?</h2>
+      <p class="sec-desc">Strong domains are the foundation of powerful brands. This one checks every box.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade d1">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 32px; height: 32px; color: var(--gold); margin-bottom: 16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+        <div class="why-title">Action-Oriented</div>
+        <p class="why-text">Short, memorable, and action-oriented.</p>
+      </div>
+      <div class="why-card fade d2">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 32px; height: 32px; color: var(--gold); margin-bottom: 16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
+        <div class="why-title">High-Value Keyword</div>
+        <p class="why-text">Contains the high-value keyword "PAY".</p>
+      </div>
+      <div class="why-card fade d3">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 32px; height: 32px; color: var(--gold); margin-bottom: 16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>
+        <div class="why-title">Premium Trust</div>
+        <p class="why-text">.com extension — the most trusted TLD globally.</p>
+      </div>
+      <div class="why-card fade d4">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 32px; height: 32px; color: var(--gold); margin-bottom: 16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+        <div class="why-title">Highly Brandable</div>
+        <p class="why-text">Easy to brand and market worldwide.</p>
+      </div>
+      <div class="why-card fade d4" style="transition-delay: .40s;">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 32px; height: 32px; color: var(--gold); margin-bottom: 16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+        <div class="why-title">Clean History</div>
+        <p class="why-text">No trademark conflicts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFECT FOR -->
+<section id="perfect">
+  <div class="inner">
+    <div class="fade">
+      <p class="sec-label">Use Cases</p>
+      <h2 class="sec-title">Perfect For</h2>
+      <p class="sec-desc">Versatile across the entire payments and fintech spectrum.</p>
+    </div>
+    <div class="use-grid">
+      <div class="use-card fade d1"><span class="use-icon">📱</span><div class="use-label">Payment Apps</div></div>
+      <div class="use-card fade d1"><span class="use-icon">🛒</span><div class="use-label">E-Commerce</div></div>
+      <div class="use-card fade d2"><span class="use-icon">🏦</span><div class="use-label">Open Banking</div></div>
+      <div class="use-card fade d2"><span class="use-icon">📅</span><div class="use-label">BNPL Platforms</div></div>
+      <div class="use-card fade d3"><span class="use-icon">⚡</span><div class="use-label">Fintech Startups</div></div>
+      <div class="use-card fade d3"><span class="use-icon">🔗</span><div class="use-label">Crypto Payments</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price">
+  <div class="inner">
+    <div class="fade" style="text-align:center;max-width:500px;margin:0 auto 44px;">
+      <p class="sec-label">Pricing</p>
+      <h2 class="sec-title">Lock In Your Brand</h2>
+      <p class="sec-desc" style="margin:0 auto;">One payment. Instant transfer. Yours forever.</p>
+    </div>
+    <div class="price-box fade">
+      <div class="price-badge">🏆 Premium Listing</div>
+      <div class="price-num">$2,450</div>
+      <p class="price-note">One-time · Secure escrow via GoDaddy · Instant transfer</p>
+      <div class="price-urgency">⚡ Domain may sell at any time — act now</div>
+      <div class="price-btns">
+        <a href="https://checkoutlink.godaddy.com/f0874ccc-f9c6-48f1-8793-71ce90b26f35" target="_blank" class="btn btn-gold btn-lg">Buy Now — $2,450</a>
+        <a href="#contact" class="btn btn-lg">Make an Offer</a>
+      </div>
+      <div class="price-trust">
+        <div class="trust-item"><span class="ti">🔒</span> Secure Escrow</div>
+        <div class="trust-item"><span class="ti">⚡</span> Instant Transfer</div>
+        <div class="trust-item"><span class="ti">✅</span> Buyer Protection</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="inner">
+    <div class="fade" style="text-align:center;max-width:480px;margin:0 auto 44px;">
+      <p class="sec-label">Contact</p>
+      <h2 class="sec-title">Make Your Offer</h2>
+      <p class="sec-desc" style="margin:0 auto;">Send us your offer. We respond within 24 hours.</p>
+    </div>
+    <div class="form-wrap fade">
+      <div id="form-body">
+        <form id="offer-form" novalidate>
+          <div class="form-row">
+            <div class="fg" id="fg-name">
+              <label for="f-name">Full Name</label>
+              <input type="text" id="f-name" placeholder="Jane Doe">
+              <span class="err-msg">Please enter your name.</span>
+            </div>
+            <div class="fg" id="fg-email">
+              <label for="f-email">Email</label>
+              <input type="email" id="f-email" placeholder="jane@company.com">
+              <span class="err-msg">Valid email required.</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fg" id="fg-offer">
+              <label for="f-offer">Your Offer (USD)</label>
+              <input type="number" id="f-offer" placeholder="e.g. 2500" min="1200">
+              <span class="err-msg" id="f-offer-err">Minimum offer price is $1,200.</span>
+            </div>
+            <div class="fg">
+              <label for="f-company">Company <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+              <input type="text" id="f-company" placeholder="Acme Fintech Inc.">
+            </div>
+          </div>
+          <div class="form-row" style="margin-bottom:20px;">
+            <div class="fg full" id="fg-msg">
+              <label for="f-msg">Message</label>
+              <textarea id="f-msg" placeholder="Tell us about your project…"></textarea>
+              <span class="err-msg">Please add a message.</span>
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">Send My Offer →</button>
+        </form>
+      </div>
+      <div class="form-success" id="form-success">
+        <div class="si">✅</div>
+        <h3>Offer Received!</h3>
+        <p>Thank you for your interest in <strong>Openandpay.com</strong>.<br>We'll be in touch within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Openandpay.com</div>
+  <p class="footer-note">Powered by <a href="https://godaddy.com" target="_blank">GoDaddy</a> · Secure domain transactions worldwide</p>
+</footer>
+
+<script>
+/* Copy domain */
+function copyDomain(tipId) {
+  navigator.clipboard.writeText('Openandpay.com').then(() => {
+    const tip = document.getElementById(tipId);
+    tip.classList.add('show');
+    setTimeout(() => tip.classList.remove('show'), 1700);
+  });
+}
+document.getElementById('hero-domain').addEventListener('click', () => copyDomain('hero-tip'));
+document.getElementById('nav-domain').addEventListener('click', () => copyDomain('nav-tip'));
+
+/* Scroll nav */
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', scrollY > 30);
+});
+
+/* Fade in on scroll */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+/* Form */
+document.getElementById('offer-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const fields = [
+    { id: 'f-name',  groupId: 'fg-name',  ok: v => v.trim().length > 1 },
+    { id: 'f-email', groupId: 'fg-email', ok: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) },
+    { id: 'f-offer', groupId: 'fg-offer', ok: v => Number(v) >= 1200 },
+    { id: 'f-msg',   groupId: 'fg-msg',   ok: v => v.trim().length > 5 },
+  ];
+  let valid = true;
+  fields.forEach(({ id, groupId, ok }) => {
+    const val = document.getElementById(id).value;
+    const grp = document.getElementById(groupId);
+    grp.classList.toggle('err', !ok(val));
+    if (!ok(val)) valid = false;
+  });
+  if (valid) {
+    const btn = document.querySelector('.btn-submit');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = 'Sending...';
+    btn.disabled = true;
+
+    try {
+      const response = await fetch('/api/offer', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: document.getElementById('f-name').value,
+          email: document.getElementById('f-email').value,
+          offer: document.getElementById('f-offer').value,
+          company: document.getElementById('f-company').value,
+          message: document.getElementById('f-msg').value
+        })
+      });
+
+      if (response.ok) {
+        document.getElementById('form-body').style.display = 'none';
+        document.getElementById('form-success').style.display = 'block';
+      } else {
+        throw new Error('Server error');
+      }
+    } catch(err) {
+      alert('Failed to send offer. Please try again later.');
+      btn.innerHTML = originalText;
+      btn.disabled = false;
+    }
+  }
+});
+</script>
+</body>
+</html>
